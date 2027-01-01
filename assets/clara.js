@@ -14,14 +14,16 @@
     cat: 'marketplace catalogue catalog liste metier departement',
     time: 'delai demarr commenc quand vite rapide start begin soon quick long duree wann schnell beginn installation install deploy',
     lang: 'langue language sprache francais anglais allemand french english german deutsch englisch franzos espagnol arabe multilingu',
-    loc: 'strasbourg strassburg paris france frankreich bureau office adresse address wo onshore offshore location basé based',
+    loc: 'strasbourg strassburg paris france frankreich bureau office adresse address wo location basé based',
     abs: 'absence absent conge vacance holiday malad sick urlaub krank remplac replace relais cover',
     hire: 'recrut embauch cdi salarie hire hiring recruit employee einstell freelance freelancer interim',
     up: 'upgrade migration version update aktualisier',
     por: 'portail portal libre-service self-service adoption',
     take: 'reprendre reprise prestataire transition handover takeover transfert passation dienstleister',
     proj: 'projet project module integration develop conseil consult implement sap salesforce projekt beratung',
-    ref: 'reference client resultat result exemple example experience preuve proof case kunden ergebnis referenz',
+    ref: 'reference client resultat result exemple example preuve proof case kunden ergebnis referenz',
+    exp: 'experien annee senior profil competen qualifi erfahrung chef architect architekt projektleiter consultant',
+    off: 'offshor onshor nearshor delocalis maroc morocco marokko tunisi =inde =india =indien outsourc externalis',
     sat: 'satisf satisfaction avis review temoign testimonial feedback content happy zufrieden bewertung recommand',
     con: 'contrat contract engagement duree resili cancel commitment location lease vertrag kundig laufzeit',
     rdv: 'contact rendez-vous rdv appel telephone phone call meeting email mail humain human person personne parler talk speak conseiller sales commercial demo devis quote angebot kontakt mensch termin anruf',
@@ -39,18 +41,20 @@
   U.de = { rush: '/de/amantra/rush/', am: '/de/amantra/', mk: '/de/amantra/ki-agenten/', tar: '/de/servicenow/preise/', sn: '/de/servicenow/', adm: '/de/servicenow/preise/', sup: '/de/servicenow/', tma: '/de/servicenow/', ref: '/de/referenzen/', prj: '/de/beratung/', c: '/de/kontakt/', priv: '/en/privacy/' };
   var T = {
     fr: {
-      role: 'Assistante virtuelle de TechX', open: 'Parler à Clara, assistante virtuelle', close: 'Fermer', ph: 'Posez votre question…', send: 'Envoyer', tease: 'Bonjour, je suis Clara. Je vous aide à choisir ?', note: 'Clara est un programme, pas une personne. Votre conversation reste dans votre navigateur.', again: 'Recommencer',
-      hello: 'Bonjour, je suis Clara, l’assistante virtuelle de TechX. Je réponds à vos questions sur ServiceNow et les agents IA, et je vous aide à choisir la bonne offre. Par quoi commence-t-on ?',
+      open: 'Parler à Clara', close: 'Fermer', ph: 'Posez votre question…', send: 'Envoyer', tease: 'Bonjour, je suis Clara. Je vous aide à choisir ?', note: 'Clara est un programme, pas une personne. Votre conversation reste dans votre navigateur.', again: 'Recommencer',
+      hello: 'Bonjour, je suis Clara. Je réponds à vos questions sur ServiceNow et les agents IA, et je vous aide à choisir la bonne offre. Par quoi commence-t-on ?',
       c: { f: 'Aidez-moi à choisir', p: 'Quels sont vos prix ?', ai: 'Que font vos agents IA ?', q: 'Demander un devis', sn: 'Support ServiceNow', data: 'Et mes données ?', t: 'En combien de temps ?', ref: 'Des exemples clients ?', h: 'Parler à un humain', pa: 'Prix des agents IA', ps: 'Prix ServiceNow' },
       a: {
-        price: 'Voici nos prix de départ, hors taxes :\n• ServiceNow, support ou administrateur : dès 150 € par jour\n• Pack de 10 tickets : dès 1 250 €\n• Agents IA sur RUSH : dès 189 € par agent et par mois, soit dès 1 890 € par mois le boîtier de 10 agents\n• Centre de services complet (TMA) : sur devis',
-        p_sn: 'Le support ServiceNow commence à 150 € HT par jour. Le pack minimum est de 10 tickets, dès 1 250 € HT. Un administrateur dédié commence aussi à 150 € HT par jour, en contrat annuel. [Comparer les offres]({tar})',
-        p_adm: 'Un administrateur ServiceNow dédié commence à 150 € HT par jour, en contrat annuel. Il est encadré par notre tech lead, et l’équipe prend le relais en cas d’absence. [Voir l’offre]({adm})',
+        price: 'Voici nos prix de départ, hors taxes :\n• ServiceNow, support ou administrateur : dès 175 € par jour\n• Pack de 10 tickets : dès 1 750 €\n• Agents IA sur RUSH : dès 189 € par agent et par mois, soit dès 1 890 € par mois le boîtier de 10 agents\n• Centre de services complet (TMA) : sur devis',
+        p_sn: 'Le support ServiceNow commence à 175 € HT par jour. Le pack minimum est de 10 tickets, dès 1 750 € HT. Un administrateur dédié commence aussi à 175 € HT par jour, en contrat annuel. [Comparer les offres]({tar})',
+        off: 'Vous n’avez pas besoin de partir offshore. Notre prix de départ, 175 € HT par jour, en est proche, et l’équipe travaille à Strasbourg, dans votre fuseau horaire et dans votre langue. Des seniors de plus de 8 ans d’expérience contrôlent la qualité. [Comparer les offres]({tar})',
+        exp: 'Chaque consultant a au moins 3 ans d’expérience. Un chef de projet technique et un architecte fonctionnel, chacun avec plus de 8 ans d’expérience, encadrent le travail. [Voir l’équipe]({sn})',
+        p_adm: 'Un administrateur ServiceNow dédié commence à 175 € HT par jour, en contrat annuel. Il a au moins 3 ans d’expérience, encadré par un chef de projet technique et un architecte fonctionnel de plus de 8 ans d’expérience, et l’équipe prend le relais en cas d’absence. [Voir l’offre]({adm})',
         p_ai: 'RUSH commence à 189 € HT par agent et par mois. Le boîtier se loue en entier : dès 1 890 € HT par mois, au même prix de 5 à 10 agents. Autant le remplir ! Matériel, agents et modèle sont compris. [Voir RUSH]({rush})',
         sn: 'Nous reprenons vos tickets, vos évolutions, vos mises à jour et l’administration de ServiceNow, depuis Strasbourg. Vous pouvez prendre des jours de support, un administrateur dédié ou une équipe complète. [Voir les offres]({sn})',
-        adm: 'Un administrateur dédié gère vos utilisateurs, votre catalogue, vos workflows et vos intégrations. Dès 150 € HT par jour, en contrat annuel. [Voir l’offre]({adm})',
-        tic: 'Notre support prend vos incidents et vos demandes, et tout reste tracé dans votre instance. Un ticket correspond à une journée de travail, et le pack de 10 commence à 1 250 € HT. [Voir l’offre support]({sup})',
-        ai: 'Ils font le travail répétitif : rapprocher des factures, trier des tickets, répondre au téléphone, relire des contrats… Vous en choisissez de 5 à 10 par boîtier, parmi 1 042. [Parcourir les agents]({mk})',
+        adm: 'Un administrateur dédié gère vos utilisateurs, votre catalogue, vos workflows et vos intégrations. Dès 175 € HT par jour, en contrat annuel. [Voir l’offre]({adm})',
+        tic: 'Notre support prend vos incidents et vos demandes, et tout reste tracé dans votre instance. Un ticket correspond à une journée de travail, et le pack de 10 commence à 1 750 € HT. [Voir l’offre support]({sup})',
+        ai: 'Ils font le travail répétitif : rapprocher des factures, trier des tickets, répondre aux clients, relire des contrats… Vous en choisissez de 5 à 10 par boîtier, parmi 1 042. [Parcourir les agents]({mk})',
         data: 'Avec RUSH, vos données ne quittent jamais vos locaux. Le modèle tourne sur un boîtier branché à votre réseau, rien ne part vers un cloud externe et chaque action est journalisée. Pour ServiceNow, vos données restent dans votre instance.',
         tok: 'Zéro token à payer et aucun GPU à acheter. Le modèle tourne sur le boîtier RUSH, pour un loyer mensuel fixe, même si vous l’utilisez beaucoup plus. [Comparer avec l’IA cloud]({rush})',
         hw: 'RUSH est un boîtier de 15 cm qui se pose sur un bureau, sans salle serveur. Il offre 1 000 TOPS, 128 Go de mémoire et un stockage chiffré. [Voir la fiche technique]({rush})',
@@ -59,19 +63,19 @@
         lang: 'Notre support ServiceNow répond en français, en anglais et en allemand, avec des locuteurs natifs. Les agents IA comprennent aussi l’espagnol, l’arabe et bien d’autres langues.',
         loc: 'Nous sommes à Paris, Strasbourg et Mannheim. Le support ServiceNow est assuré depuis Strasbourg, dans votre fuseau horaire.',
         abs: 'L’équipe prend le relais pendant les congés et les absences. C’est un vrai avantage face à un recrutement ou à un freelance seul.',
-        hire: 'Recruter prend des mois et repose sur une seule personne. Un freelance coûte environ 505 € par jour en moyenne. Chez nous, vous avez une équipe, dès 150 € HT par jour. [Comparer]({sn})',
+        hire: 'Recruter prend des mois et repose sur une seule personne. Un freelance coûte environ 505 € par jour en moyenne. Chez nous, vous avez une équipe, dès 175 € HT par jour. [Comparer]({sn})',
         up: 'Nous testons la nouvelle version sur vos personnalisations, hors production, puis nous planifions la mise en production avec vous.',
         por: 'Nous simplifions les formulaires et automatisons les demandes fréquentes. Chez un fabricant de semi-conducteurs, 50 % des demandes sont passées en libre-service. [Voir nos clients]({ref})',
         take: 'Oui, nous reprenons la suite d’un prestataire ou d’un administrateur. Nous commençons par un audit, documentons votre instance, puis travaillons avec votre équipe avant la bascule.',
         proj: 'Oui, nous faisons aussi des projets : nouveaux modules, intégrations, migrations. Ils sont sur devis. [Voir conseil et projets]({prj})',
         ref: 'Trois exemples : 25 000 heures économisées par an chez un équipementier automobile, 50 % de demandes en libre-service chez un fabricant de semi-conducteurs, et 40 % de délais en moins dans un groupe de bancassurance. [Tous les cas clients]({ref})',
-        sat: 'À la Banque de France, 99,8 % des tickets ont été traités dans les délais. Chez un fabricant de semi-conducteurs, le service desk a 30 % de charge en moins, et ses techniciens se consacrent aux incidents de production. Le CTO d’une fintech juge notre expertise technique « sans égale ». [Lire les cas clients]({ref})',
+        sat: 'À la Banque de France, 99,8 % des tickets ont été traités dans les délais. Chez un fabricant de semi-conducteurs, le service desk a 30 % de charge en moins, et ses techniciens se consacrent aux incidents de production. Et un groupe logistique international dit de nous : « ils ont repensé la façon dont nos services communiquent ». [Lire les cas clients]({ref})',
         con: 'L’administrateur dédié est en contrat annuel. Les tickets s’achètent par pack de 10 minimum. RUSH se loue sur 30 mois, avec un boîtier remplacé en cas de panne.',
-        rdv: 'Avec plaisir. Laissez vos coordonnées : notre tech lead répond en général sous 24 heures.',
+        rdv: 'Avec plaisir. Laissez vos coordonnées : notre équipe répond en général sous 24 heures.',
         who: 'Je suis un programme, pas une personne. Je connais bien les offres TechX, et pour le reste je vous passe l’équipe.',
         co: 'Group TechX est spécialiste de ServiceNow et partenaire d’Amantra pour les agents IA. Le Dr Aziz Fatehi en est le CEO, et Khalid Laiche le directeur commercial.',
         job: 'Je m’occupe seulement des offres. Pour une candidature, écrivez à l’équipe depuis la [page contact]({c}).',
-        neg: 'Je ne peux pas accorder de remise. En revanche, le pack de 10 tickets commence à 1 250 € HT et RUSH garde le même prix de 5 à 10 agents. Pour un volume plus important, demandez un devis.',
+        neg: 'Je ne peux pas accorder de remise. En revanche, RUSH garde le même prix de 5 à 10 agents. Pour un volume plus important, demandez un devis.',
         why: 'Ce sont des prix de départ. Le prix final dépend de l’offre, de la durée et du périmètre ; l’équipe vous le confirme dans un devis, sans engagement.',
         hi: 'Bonjour ! Vous cherchez plutôt de l’aide sur ServiceNow ou des agents IA ?', ty: 'Avec plaisir ! Autre chose ?',
         none: 'Je préfère ne pas inventer. Je peux transmettre cette question à l’équipe, ou vous aider sur un de ces sujets :'
@@ -81,22 +85,24 @@
         use: ['Utilisez-vous déjà ServiceNow ?', ['Oui', 'Pas encore']], loc: ['Vos données doivent-elles rester dans vos locaux ?', ['Oui, c’est important', 'Non, le cloud me va']],
         size: ['Combien de personnes travaillent dans votre entreprise ?', ['Moins de 50', '50 à 199', '200 à 999', '1 000 et plus']]
       },
-      r: { tic: 'Je vous conseille le **pack de tickets**. Vous utilisez vos jours de support quand vous en avez besoin. Dès 150 € HT par jour, pack de 10 dès 1 250 € HT.', adm: 'Je vous conseille l’**administrateur dédié**. Une personne suit votre instance, et l’équipe la remplace en cas d’absence. Dès 150 € HT par jour, en contrat annuel.', tma: 'Je vous conseille le **centre de services complet**. Tech lead, administrateurs et support sous un seul contrat, avec un bilan chaque mois. Le prix est sur devis.', rush: 'Je vous conseille **RUSH**. Jusqu’à 10 agents sur un boîtier installé chez vous, à coût fixe. Dès 189 € HT par agent et par mois, boîtier de 10 dès 1 890 €.', am: 'Je vous conseille la **plateforme Amantra**. Les mêmes agents, dans le cloud de votre choix. L’équipe chiffre selon votre usage.', prj: 'Le mieux est d’en parler avec notre tech lead. Il regarde votre contexte et vous propose un périmètre et un prix.' },
+      r: { tic: 'Je vous conseille le **pack de tickets**. Vous utilisez vos jours de support quand vous en avez besoin. Dès 175 € HT par jour, pack de 10 dès 1 750 € HT.', adm: 'Je vous conseille l’**administrateur dédié**. Une personne suit votre instance, et l’équipe la remplace en cas d’absence. Dès 175 € HT par jour, en contrat annuel.', tma: 'Je vous conseille le **centre de services complet**. Chef de projet technique, architecte fonctionnel, administrateurs et support sous un seul contrat, avec un bilan chaque mois. Le prix est sur devis.', rush: 'Je vous conseille **RUSH**. Jusqu’à 10 agents sur un boîtier installé chez vous, à coût fixe. Dès 189 € HT par agent et par mois, boîtier de 10 dès 1 890 €.', am: 'Je vous conseille la **plateforme Amantra**. Les mêmes agents, dans le cloud de votre choix. L’équipe chiffre selon votre usage.', prj: 'Le mieux est d’en parler avec notre chef de projet technique. Il regarde votre contexte et vous propose un périmètre et un prix.' },
       sum: 'Besoin : #1.', s2: 'ServiceNow déjà en place : #.', s3: 'Données à garder sur site : #.', ask: 'Ma question : #', via: '(Préparé avec Clara)', small: 'Votre demande est prête, il reste à ajouter vos coordonnées.'
     },
     en: {
-      role: 'TechX virtual assistant', open: 'Chat with Clara, virtual assistant', close: 'Close', ph: 'Ask your question…', send: 'Send', tease: 'Hi, I’m Clara. Can I help you choose?', note: 'Clara is a program, not a person. Your conversation stays in your browser.', again: 'Start again',
-      hello: 'Hi, I’m Clara, TechX’s virtual assistant. I answer questions about ServiceNow and AI agents, and help you choose the right plan. Where shall we start?',
+      open: 'Chat with Clara', close: 'Close', ph: 'Ask your question…', send: 'Send', tease: 'Hi, I’m Clara. Can I help you choose?', note: 'Clara is a program, not a person. Your conversation stays in your browser.', again: 'Start again',
+      hello: 'Hi, I’m Clara. I answer questions about ServiceNow and AI agents, and help you choose the right plan. Where shall we start?',
       c: { f: 'Help me choose', p: 'What are your prices?', ai: 'What do your AI agents do?', q: 'Get a quote', sn: 'ServiceNow support', data: 'What about my data?', t: 'How long does it take?', ref: 'Any client examples?', h: 'Talk to a human', pa: 'AI agent prices', ps: 'ServiceNow prices' },
       a: {
-        price: 'Here are our starting prices, excluding VAT:\n• ServiceNow support or administrator: from €150 a day\n• Pack of 10 tickets: from €1,250\n• AI agents on RUSH: from €189 per agent per month, which is from €1,890 a month for a box of 10\n• Full support centre (TMA): on quote',
-        p_sn: 'ServiceNow support starts at €150 a day excl. VAT. The minimum pack is 10 tickets, from €1,250. A dedicated administrator also starts at €150 a day, on a yearly contract. [Compare the plans]({tar})',
-        p_adm: 'A dedicated ServiceNow administrator starts at €150 a day excl. VAT, on a yearly contract. Our tech lead supervises the work, and the team covers absences. [See the plan]({adm})',
+        price: 'Here are our starting prices, excluding VAT:\n• ServiceNow support or administrator: from €175 a day\n• Pack of 10 tickets: from €1,750\n• AI agents on RUSH: from €189 per agent per month, which is from €1,890 a month for a box of 10\n• Full support centre (TMA): on quote',
+        p_sn: 'ServiceNow support starts at €175 a day excl. VAT. The minimum pack is 10 tickets, from €1,750. A dedicated administrator also starts at €175 a day, on a yearly contract. [Compare the plans]({tar})',
+        off: 'You don’t need to go offshore. Our starting price, €175 a day excl. VAT, is close to it, and the team works in Strasbourg, in the European time zone. Seniors with over 8 years of experience check the quality. [Compare the plans]({tar})',
+        exp: 'Every consultant has at least 3 years of experience. A technical project manager and a functional architect, each with over 8 years, supervise the work. [Meet the team]({sn})',
+        p_adm: 'A dedicated ServiceNow administrator starts at €175 a day excl. VAT, on a yearly contract. They have at least 3 years of experience, and a technical project manager and a functional architect with over 8 years supervise the work, and the team covers absences. [See the plan]({adm})',
         p_ai: 'RUSH starts at €189 per agent per month excl. VAT. You lease the whole box: from €1,890 a month, the same price from 5 to 10 agents. So you may as well fill it! Hardware, agents and model are included. [See RUSH]({rush})',
         sn: 'We take over your ServiceNow tickets, enhancements, upgrades and administration, from Strasbourg. You can take support days, a dedicated administrator or a full team. [See the plans]({sn})',
-        adm: 'A dedicated administrator runs your users, catalogue, workflows and integrations. From €150 a day excl. VAT, on a yearly contract. [See the plan]({adm})',
-        tic: 'Our support team handles your incidents and requests, and everything stays tracked in your instance. One ticket is one day of work, and a pack of 10 starts at €1,250 excl. VAT. [See support]({sup})',
-        ai: 'They do the repetitive work: matching invoices, sorting tickets, answering the phone, reviewing contracts… You choose 5 to 10 per box, out of 1,042. [Browse the agents]({mk})',
+        adm: 'A dedicated administrator runs your users, catalogue, workflows and integrations. From €175 a day excl. VAT, on a yearly contract. [See the plan]({adm})',
+        tic: 'Our support team handles your incidents and requests, and everything stays tracked in your instance. One ticket is one day of work, and a pack of 10 starts at €1,750 excl. VAT. [See support]({sup})',
+        ai: 'They do the repetitive work: matching invoices, sorting tickets, answering customers, reviewing contracts… You choose 5 to 10 per box, out of 1,042. [Browse the agents]({mk})',
         data: 'With RUSH, your data never leaves your building. The model runs on a box plugged into your network, nothing goes to an outside cloud, and every action is logged. For ServiceNow, your data stays in your instance.',
         tok: 'No tokens to pay for and no GPU to buy. The model runs on the RUSH box for a fixed monthly lease, even if you use it much more. [Compare with cloud AI]({rush})',
         hw: 'RUSH is a 15 cm box that sits on a desk, with no server room. It has 1,000 TOPS, 128 GB of memory and encrypted storage. [See the specifications]({rush})',
@@ -105,19 +111,19 @@
         lang: 'Our ServiceNow support team works in English, French and German, with native speakers. The AI agents also understand Spanish, Arabic and many more languages.',
         loc: 'We are in Paris, Strasbourg and Mannheim. ServiceNow support is delivered from Strasbourg, in the European time zone.',
         abs: 'The team covers holidays and absences. That is a real advantage over a single hire or freelancer.',
-        hire: 'Hiring takes months and depends on one person. A freelancer costs about €505 a day on average in France. With us you get a team, from €150 a day excl. VAT. [Compare]({sn})',
+        hire: 'Hiring takes months and depends on one person. A freelancer costs about €505 a day on average in France. With us you get a team, from €175 a day excl. VAT. [Compare]({sn})',
         up: 'We test the new version against your customisations, outside production, then plan the go-live with you.',
         por: 'We simplify forms and automate common requests. At a semiconductor manufacturer, 50% of requests moved to self-service. [See our clients]({ref})',
         take: 'Yes, we can take over from a partner or an administrator. We start with a review, document your instance, then work alongside your team before the switch.',
         proj: 'Yes, we also run projects: new modules, integrations, migrations. They are quoted separately. [See consulting and projects]({prj})',
         ref: 'Three examples: 25,000 hours saved a year at a car parts manufacturer, 50% self-service at a semiconductor manufacturer, and 40% faster processing at a banking and insurance group. [All use cases]({ref})',
-        sat: 'At Banque de France, 99.8% of tickets were handled on time. At a semiconductor manufacturer, service desk workload fell by 30%, so technicians now focus on production incidents. And a fintech CTO called our technical expertise “second to none”. [Read the use cases]({ref})',
+        sat: 'At Banque de France, 99.8% of tickets were handled on time. At a semiconductor manufacturer, service desk workload fell by 30%, so technicians now focus on production incidents. And an international logistics group said we “completely reimagined how our departments communicate”. [Read the use cases]({ref})',
         con: 'The dedicated administrator is on a yearly contract. Tickets come in packs of at least 10. RUSH is leased for 30 months, with a replacement box if it fails.',
-        rdv: 'Happy to arrange that. Leave your details and our tech lead usually replies within 24 hours.',
+        rdv: 'Happy to arrange that. Leave your details and our team usually replies within 24 hours.',
         who: 'I’m a program, not a person. I know the TechX plans well, and I hand over to the team for anything else.',
         co: 'Group TechX specialises in ServiceNow and is an Amantra partner for AI agents. Dr Aziz Fatehi is the CEO, and Khalid Laiche is the Sales Director.',
         job: 'I only cover our services. For a job application, please write to the team from the [contact page]({c}).',
-        neg: 'I can’t grant discounts. But the pack of 10 tickets starts at €1,250 excl. VAT, and RUSH costs the same from 5 to 10 agents. For larger volumes, ask for a quote.',
+        neg: 'I can’t grant discounts. But RUSH costs the same from 5 to 10 agents. For larger volumes, ask for a quote.',
         why: 'These are starting prices. The final price depends on the plan, duration and scope; the team confirms it in a quote, with no commitment.',
         hi: 'Hello! Are you looking for help with ServiceNow, or for AI agents?', ty: 'You’re welcome! Anything else?',
         none: 'I’d rather not guess. I can pass this question to the team, or help with one of these:'
@@ -127,22 +133,24 @@
         use: ['Do you already use ServiceNow?', ['Yes', 'Not yet']], loc: ['Must your data stay on your premises?', ['Yes, it matters', 'No, cloud is fine']],
         size: ['How many people work at your company?', ['Under 50', '50 to 199', '200 to 999', '1,000 or more']]
       },
-      r: { tic: 'I suggest the **ticket pack**. You use your support days when you need them. From €150 a day, pack of 10 from €1,250, excl. VAT.', adm: 'I suggest the **dedicated administrator**. One person looks after your instance, and the team covers absences. From €150 a day excl. VAT, on a yearly contract.', tma: 'I suggest the **full support centre**. A tech lead, administrators and support under one contract, with a monthly review. It is priced on quote.', rush: 'I suggest **RUSH**. Up to 10 agents on a box at your site, at a fixed cost. From €189 per agent per month, box of 10 from €1,890, excl. VAT.', am: 'I suggest the **Amantra platform**. The same agents, in the cloud you choose. The team prices it on your usage.', prj: 'The best next step is a talk with our tech lead, who will look at your context and propose a scope and price.' },
+      r: { tic: 'I suggest the **ticket pack**. You use your support days when you need them. From €175 a day, pack of 10 from €1,750, excl. VAT.', adm: 'I suggest the **dedicated administrator**. One person looks after your instance, and the team covers absences. From €175 a day excl. VAT, on a yearly contract.', tma: 'I suggest the **full support centre**. A technical project manager, a functional architect, administrators and support under one contract, with a monthly review. It is priced on quote.', rush: 'I suggest **RUSH**. Up to 10 agents on a box at your site, at a fixed cost. From €189 per agent per month, box of 10 from €1,890, excl. VAT.', am: 'I suggest the **Amantra platform**. The same agents, in the cloud you choose. The team prices it on your usage.', prj: 'The best next step is a talk with our technical project manager, who will look at your context and propose a scope and price.' },
       sum: 'What we need: #1.', s2: 'Already using ServiceNow: #.', s3: 'Data must stay on site: #.', ask: 'My question: #', via: '(Prepared with Clara)', small: 'Your request is ready. Just add your contact details.'
     },
     de: {
-      role: 'Virtuelle Assistentin von TechX', open: 'Mit Clara chatten, virtuelle Assistentin', close: 'Schließen', ph: 'Ihre Frage…', send: 'Senden', tease: 'Hallo, ich bin Clara. Darf ich helfen?', note: 'Clara ist ein Programm, keine Person. Ihr Gespräch bleibt in Ihrem Browser.', again: 'Neu beginnen',
-      hello: 'Hallo, ich bin Clara, die virtuelle Assistentin von TechX. Ich beantworte Fragen zu ServiceNow und KI-Agenten und helfe Ihnen bei der Auswahl. Womit fangen wir an?',
+      open: 'Mit Clara chatten', close: 'Schließen', ph: 'Ihre Frage…', send: 'Senden', tease: 'Hallo, ich bin Clara. Darf ich helfen?', note: 'Clara ist ein Programm, keine Person. Ihr Gespräch bleibt in Ihrem Browser.', again: 'Neu beginnen',
+      hello: 'Hallo, ich bin Clara. Ich beantworte Fragen zu ServiceNow und KI-Agenten und helfe Ihnen bei der Auswahl. Womit fangen wir an?',
       c: { f: 'Bei der Auswahl helfen', p: 'Was kostet das?', ai: 'Was können die KI-Agenten?', q: 'Angebot anfordern', sn: 'ServiceNow-Support', data: 'Und meine Daten?', t: 'Wie schnell geht es?', ref: 'Gibt es Referenzen?', h: 'Mit einem Menschen sprechen', pa: 'Preise für KI-Agenten', ps: 'Preise für ServiceNow' },
       a: {
-        price: 'Unsere Startpreise, zzgl. MwSt.:\n• ServiceNow-Support oder Administrator: ab 150 € pro Tag\n• Paket mit 10 Tickets: ab 1.250 €\n• KI-Agenten auf RUSH: ab 189 € pro Agent und Monat, also ab 1.890 € pro Monat für eine Box mit 10 Agenten\n• Komplettes Support-Center: auf Anfrage',
-        p_sn: 'ServiceNow-Support beginnt bei 150 € pro Tag zzgl. MwSt. Das kleinste Paket umfasst 10 Tickets, ab 1.250 €. Ein fester Administrator beginnt ebenfalls bei 150 € pro Tag, im Jahresvertrag.',
-        p_adm: 'Ein fester ServiceNow-Administrator beginnt bei 150 € pro Tag zzgl. MwSt., im Jahresvertrag. Das Team vertritt bei Abwesenheit.',
+        price: 'Unsere Startpreise, zzgl. MwSt.:\n• ServiceNow-Support oder Administrator: ab 175 € pro Tag\n• Paket mit 10 Tickets: ab 1.750 €\n• KI-Agenten auf RUSH: ab 189 € pro Agent und Monat, also ab 1.890 € pro Monat für eine Box mit 10 Agenten\n• Komplettes Support-Center: auf Anfrage',
+        p_sn: 'ServiceNow-Support beginnt bei 175 € pro Tag zzgl. MwSt. Das kleinste Paket umfasst 10 Tickets, ab 1.750 €. Ein fester Administrator beginnt ebenfalls bei 175 € pro Tag, im Jahresvertrag.',
+        off: 'Offshoring ist nicht nötig. Unser Startpreis von 175 € pro Tag zzgl. MwSt. liegt nahe am Offshore-Niveau, und das Team arbeitet in Straßburg, direkt an der deutschen Grenze. Erfahrene Fachleute mit über 8 Jahren Erfahrung prüfen die Qualität. [Angebote vergleichen]({tar})',
+        exp: 'Alle Berater haben mindestens 3 Jahre Erfahrung. Ein technischer Projektleiter und ein Functional Architect mit je über 8 Jahren Erfahrung leiten die Arbeit. [Zum Team]({sn})',
+        p_adm: 'Ein fester ServiceNow-Administrator beginnt bei 175 € pro Tag zzgl. MwSt., im Jahresvertrag. Er hat mindestens 3 Jahre Erfahrung, geführt von einem technischen Projektleiter und einem Functional Architect mit über 8 Jahren Erfahrung. Er hat mindestens 3 Jahre Erfahrung, geführt von einem technischen Projektleiter und einem Functional Architect mit über 8 Jahren Erfahrung. Er hat mindestens 3 Jahre Erfahrung, geführt von einem technischen Projektleiter und einem Functional Architect mit über 8 Jahren Erfahrung. Das Team vertritt bei Abwesenheit.',
         p_ai: 'RUSH beginnt bei 189 € pro Agent und Monat zzgl. MwSt. Sie mieten die ganze Box: ab 1.890 € pro Monat, zum gleichen Preis für 5 bis 10 Agenten. [RUSH ansehen]({rush})',
         sn: 'Wir übernehmen Tickets, Anpassungen, Upgrades und die Administration Ihrer ServiceNow-Instanz, von Straßburg aus. [Angebote ansehen]({sn})',
-        adm: 'Ein fester Administrator betreut Benutzer, Katalog, Workflows und Integrationen. Ab 150 € pro Tag zzgl. MwSt., im Jahresvertrag.',
-        tic: 'Unser Support bearbeitet Incidents und Anfragen direkt in Ihrer Instanz. Ein Ticket entspricht einem Arbeitstag, das Paket mit 10 Tickets beginnt bei 1.250 € zzgl. MwSt.',
-        ai: 'Sie übernehmen wiederkehrende Arbeit: Rechnungen abgleichen, Tickets sortieren, Anrufe annehmen, Verträge prüfen. Pro Box wählen Sie 5 bis 10 von 1.042 Agenten. [Agenten ansehen]({mk})',
+        adm: 'Ein fester Administrator betreut Benutzer, Katalog, Workflows und Integrationen. Ab 175 € pro Tag zzgl. MwSt., im Jahresvertrag.',
+        tic: 'Unser Support bearbeitet Incidents und Anfragen direkt in Ihrer Instanz. Ein Ticket entspricht einem Arbeitstag, das Paket mit 10 Tickets beginnt bei 1.750 € zzgl. MwSt.',
+        ai: 'Sie übernehmen wiederkehrende Arbeit: Rechnungen abgleichen, Tickets sortieren, Kundenfragen beantworten, Verträge prüfen. Pro Box wählen Sie 5 bis 10 von 1.042 Agenten. [Agenten ansehen]({mk})',
         data: 'Mit RUSH verlassen Ihre Daten nie Ihr Gebäude. Das Modell läuft auf einer Box in Ihrem Netzwerk, und jede Aktion wird protokolliert. Bei ServiceNow bleiben Ihre Daten in Ihrer Instanz.',
         tok: 'Keine Token-Kosten und keine GPU, die Sie kaufen müssen. Das Modell läuft auf der RUSH-Box, zu einer festen Monatsmiete.',
         hw: 'RUSH ist eine 15 cm große Box für den Schreibtisch, ohne Serverraum. [Technische Daten]({rush})',
@@ -150,12 +158,12 @@
         time: 'Bei ServiceNow dauert die Übergabe einige Wochen. Eine RUSH-Box läuft nach etwa 3 Stunden; die Anbindung Ihrer Systeme hängt von Ihrer Umgebung ab.',
         lang: 'Unser ServiceNow-Support arbeitet auf Deutsch, Englisch und Französisch, mit Muttersprachlern.',
         loc: 'Wir sind in Paris, Straßburg und Mannheim. Der ServiceNow-Support kommt aus Straßburg, direkt an der deutschen Grenze.',
-        abs: 'Das Team vertritt bei Urlaub und Krankheit.', hire: 'Eine Einstellung dauert Monate und hängt an einer Person. Bei uns bekommen Sie ein Team, ab 150 € pro Tag zzgl. MwSt.',
+        abs: 'Das Team vertritt bei Urlaub und Krankheit.', hire: 'Eine Einstellung dauert Monate und hängt an einer Person. Bei uns bekommen Sie ein Team, ab 175 € pro Tag zzgl. MwSt.',
         up: 'Wir testen die neue Version außerhalb der Produktion und planen den Go-live mit Ihnen.', por: 'Wir vereinfachen Formulare und automatisieren häufige Anfragen. Bei einem Halbleiterhersteller laufen 50 % der Anfragen im Self-Service.',
         take: 'Ja, wir übernehmen auch von einem anderen Dienstleister oder Administrator. Wir beginnen mit einer Analyse und dokumentieren Ihre Instanz.', proj: 'Ja, wir machen auch Projekte: neue Module, Integrationen, Migrationen. Der Preis kommt auf Anfrage.',
         ref: 'Drei Beispiele: 25.000 Stunden Ersparnis pro Jahr bei einem Autozulieferer, 50 % Self-Service bei einem Halbleiterhersteller und 40 % schnellere Bearbeitung bei einer Bank- und Versicherungsgruppe. [Alle Referenzen]({ref})',
         sat: 'Bei der Banque de France wurden 99,8 % der Tickets fristgerecht bearbeitet. Bei einem Halbleiterhersteller sank die Last im Service Desk um 30 %. [Referenzen lesen]({ref})',
-        con: 'Der feste Administrator läuft im Jahresvertrag. Tickets gibt es ab 10 Stück. RUSH wird für 30 Monate gemietet.', rdv: 'Gerne. Hinterlassen Sie Ihre Kontaktdaten, unser Tech Lead antwortet in der Regel innerhalb von 24 Stunden.',
+        con: 'Der feste Administrator läuft im Jahresvertrag. Tickets gibt es ab 10 Stück. RUSH wird für 30 Monate gemietet.', rdv: 'Gerne. Hinterlassen Sie Ihre Kontaktdaten, unser Team antwortet in der Regel innerhalb von 24 Stunden.',
         who: 'Ich bin ein Programm, keine Person. Für alles Weitere übergebe ich an das Team.', co: 'Group TechX ist auf ServiceNow spezialisiert und Partner von Amantra für KI-Agenten. CEO ist Dr. Aziz Fatehi.',
         job: 'Ich kenne nur unsere Angebote. Für Bewerbungen nutzen Sie bitte die [Kontaktseite]({c}).', neg: 'Rabatte kann ich nicht geben. Für größere Mengen fordern Sie bitte ein Angebot an.', why: 'Das sind Startpreise. Der Endpreis hängt von Angebot, Laufzeit und Umfang ab.',
         hi: 'Hallo! Geht es um ServiceNow oder um KI-Agenten?', ty: 'Gerne! Noch etwas?', none: 'Ich möchte nichts erfinden. Ich kann die Frage an das Team weitergeben oder hier helfen:'
@@ -165,7 +173,7 @@
         use: ['Nutzen Sie ServiceNow bereits?', ['Ja', 'Noch nicht']], loc: ['Müssen Ihre Daten im Haus bleiben?', ['Ja, das ist wichtig', 'Nein, Cloud ist in Ordnung']],
         size: ['Wie viele Menschen arbeiten in Ihrem Unternehmen?', ['Unter 50', '50 bis 199', '200 bis 999', '1.000 und mehr']]
       },
-      r: { tic: 'Ich empfehle das **Ticket-Paket**. Ab 150 € pro Tag, 10 Tickets ab 1.250 €, zzgl. MwSt.', adm: 'Ich empfehle den **festen Administrator**. Ab 150 € pro Tag zzgl. MwSt., im Jahresvertrag, mit Vertretung durch das Team.', tma: 'Ich empfehle das **komplette Support-Center**. Tech Lead, Administratoren und Support in einem Vertrag. Preis auf Anfrage.', rush: 'Ich empfehle **RUSH**. Bis zu 10 Agenten auf einer Box bei Ihnen. Ab 189 € pro Agent und Monat, Box mit 10 Agenten ab 1.890 €, zzgl. MwSt.', am: 'Ich empfehle die **Amantra-Plattform**: dieselben Agenten, in der Cloud Ihrer Wahl. Preis nach Nutzung.', prj: 'Am besten sprechen Sie mit unserem Tech Lead. Sie erhalten dann einen Umfang und einen Preis.' },
+      r: { tic: 'Ich empfehle das **Ticket-Paket**. Ab 175 € pro Tag, 10 Tickets ab 1.750 €, zzgl. MwSt.', adm: 'Ich empfehle den **festen Administrator**. Ab 175 € pro Tag zzgl. MwSt., im Jahresvertrag, mit Vertretung durch das Team.', tma: 'Ich empfehle das **komplette Support-Center**. Technischer Projektleiter, Functional Architect, Administratoren und Support in einem Vertrag. Preis auf Anfrage.', rush: 'Ich empfehle **RUSH**. Bis zu 10 Agenten auf einer Box bei Ihnen. Ab 189 € pro Agent und Monat, Box mit 10 Agenten ab 1.890 €, zzgl. MwSt.', am: 'Ich empfehle die **Amantra-Plattform**: dieselben Agenten, in der Cloud Ihrer Wahl. Preis nach Nutzung.', prj: 'Am besten sprechen Sie mit unserem technischen Projektleiter. Sie erhalten dann einen Umfang und einen Preis.' },
       sum: 'Bedarf: #1.', s2: 'ServiceNow bereits im Einsatz: #.', s3: 'Daten müssen im Haus bleiben: #.', ask: 'Meine Frage: #', via: '(Mit Clara vorbereitet)', small: 'Ihre Anfrage ist vorbereitet. Es fehlen nur Ihre Kontaktdaten.'
     }
   };
@@ -197,11 +205,13 @@
     if (/mises? a jour|montee de version/.test(n) && !any('p')) return 'up';
     if (/combien de (temps|jours|semaines|mois)|how (long|soon|fast)|wie (lange|schnell)/.test(n)) return 'time';
     if (/(combien d.? ?|how many |wie viele )(agents|agenten)/.test(n)) return 'ai';
+    if (/\b(ou|where|wo) (etes|sont|est|se trouv|are|is|sind|sitz|ist)/.test(n)) return 'loc';
+    if (/offshor|nearshor|delocalis/.test(n)) return 'off';
     if (any('job')) return 'job';
     if (any('neg')) return 'neg';
     if (any('why') && (any('p') || S.last.indexOf('p') === 0)) return 'why';
     if (any('p')) return any('tok') ? 'tok' : both ? 'price' : any('adm') ? 'p_adm' : any('hire') ? 'hire' : any('ai') || any('sn') || any('tic') || S.last && S.last !== 'price' ? (S.area === 'ai' ? 'p_ai' : S.area === 'sn' ? 'p_sn' : 'price') : 'price';
-    ['tok', 'take', 'up', 'por', 'abs', 'hire', 'data', 'lang', 'hw', 'cat', 'con', 'time', 'sat', 'ref', 'rdv', 'proj', 'loc', 'cmp', 'adm', 'tic', 'ai', 'sn', 'who', 'co', 'hi', 'ty'].reduce(function (m, k) { if (s[k] > m) { id = k; return s[k]; } return m; }, 0);
+    ['tok', 'take', 'up', 'por', 'abs', 'hire', 'data', 'lang', 'hw', 'cat', 'con', 'time', 'off', 'exp', 'sat', 'ref', 'rdv', 'proj', 'loc', 'cmp', 'adm', 'tic', 'ai', 'sn', 'who', 'co', 'hi', 'ty'].reduce(function (m, k) { if (s[k] > m) { id = k; return s[k]; } return m; }, 0);
     return id || 'none';
   }
 
@@ -216,11 +226,11 @@
   var root = $('div', 'clara'), btn = $('button', 'clara__b'), pan = $('section', 'clara__p'), log = $('div', 'clara__log'), chips = $('div', 'clara__c'), form = $('form', 'clara__f'), inp = $('input'), tease = $('div', 'clara__t'), head = $('header'), busy = 0;
   var img = function () { var i = $('img'); i.src = AV; i.alt = ''; i.width = i.height = 64; return i; };
   function labels() {
-    var t = T[L]; btn.setAttribute('aria-label', t.open); pan.setAttribute('aria-label', 'Clara, ' + t.role); inp.placeholder = t.ph; inp.setAttribute('aria-label', t.ph); pan.lang = L;
-    head.querySelector('span').textContent = t.role; head.querySelector('.clara__x').setAttribute('aria-label', t.close); head.querySelector('.clara__r').textContent = t.again; form.querySelector('button').textContent = t.send; pan.querySelector('.clara__n').textContent = t.note;
+    var t = T[L]; btn.setAttribute('aria-label', t.open); pan.setAttribute('aria-label', 'Clara'); inp.placeholder = t.ph; inp.setAttribute('aria-label', t.ph); pan.lang = L;
+    head.querySelector('.clara__x').setAttribute('aria-label', t.close); head.querySelector('.clara__r').textContent = t.again; form.querySelector('button').textContent = t.send; pan.querySelector('.clara__n').textContent = t.note;
   }
   btn.type = 'button'; btn.append(img()); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'clara'); pan.id = 'clara'; pan.hidden = true; pan.setAttribute('role', 'dialog');
-  head.append(img(), (function () { var d = $('div'); d.append($('b', '', 'Clara'), $('span')); return d; })(), $('button', 'clara__r'), $('button', 'clara__x', '×')); head.querySelectorAll('button').forEach(function (b) { b.type = 'button'; });
+  head.append(img(), (function () { var d = $('div'); d.append($('b', '', 'Clara')); return d; })(), $('button', 'clara__r'), $('button', 'clara__x', '×')); head.querySelectorAll('button').forEach(function (b) { b.type = 'button'; });
   log.setAttribute('role', 'log'); log.setAttribute('aria-live', 'polite'); inp.maxLength = 300; inp.autocomplete = 'off'; form.append(inp, $('button')); pan.append(head, log, chips, form, $('p', 'clara__n')); root.append(pan, tease, btn);
 
   function draw(m) { var d = $('div', 'clara__m' + (m.me ? ' is-me' : '')); if (m.me) d.textContent = m.t; else rich(d, m.t); log.append(d); log.scrollTop = m.me ? log.scrollHeight : Math.max(0, d.offsetTop - 12); return d; }

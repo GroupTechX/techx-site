@@ -3,9 +3,9 @@
 > Group TechX runs an onshore ServiceNow support centre in Strasbourg, France, is present in Paris and Mannheim, and deploys Amantra AI agents on customers' own premises. Support is given in English, French and German by native speakers.
 
 ## Key facts
-- ServiceNow support: day tickets from €150 each, in packs of at least 10. One ticket is one working day of one team member.
-- Dedicated ServiceNow administrator: from €150 per day on a yearly contract.
-- ServiceNow support centre (TMA, third-party application maintenance): a tech lead, administrators and support staff under one contract, with agreed response times and a monthly review.
+- ServiceNow support: day tickets from €175 each, in packs of at least 10. One ticket is one working day of one team member.
+- Dedicated ServiceNow administrator: from €175 per day on a yearly contract.
+- ServiceNow support centre (TMA, third-party application maintenance): a technical project manager, a functional architect, administrators and support staff under one contract, with agreed response times and a monthly review.
 - RUSH, the on-premise AI box by Amantra: 5 to 10 agents per box, from €189 per agent per month for a full box of 10 (from €1,890 per month per box, same price from 5 to 10 agents), no token or GPU charges, live in about 3 hours.
 - Amantra marketplace: more than 1,000 ready-made AI agents.
 - Support languages: English, French and German, with native speakers.

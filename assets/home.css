@@ -24,7 +24,7 @@
 :root:root:root:root:root .nx .bars>div{display:grid;grid-template-columns:1fr auto;gap:.3rem 1rem;margin-bottom:.9rem}
 :root:root:root:root:root .nx .bars b{font-weight:640}
 :root:root:root:root:root .nx .bars i{grid-column:1/-1;height:1.5rem;border-radius:5px;background:#b8c3cf;max-width:var(--w,64%);transition:max-width .25s ease-out}
-:root:root:root:root:root .nx .bars .us i{background:var(--orange);max-width:calc(var(--w,64%)*.297);width:100%!important}
+:root:root:root:root:root .nx .bars .us i{background:var(--orange);max-width:calc(var(--w,64%)*.347);width:100%!important}
 :root:root:root:root:root .nx .win{background:#e2f6ea;color:#0c5a35;border-radius:8px;padding:.8rem 1rem;margin:1.1rem 0;font-weight:560}
 :root:root:root:root:root .nx .win strong{font-size:1.55rem;font-weight:680;letter-spacing:-.02em;white-space:nowrap}
 :root:root:root:root:root .nx .save .btn{display:block;text-align:center}
@@ -177,3 +177,11 @@
 @media(max-width:80rem){:root:root:root:root:root .nx .names img{--k:.84}}
 @media(max-width:62rem){:root:root:root:root:root .nx .gain{grid-template-columns:1fr 1fr}:root:root:root:root:root .nx .idea{grid-template-columns:1fr}:root:root:root:root:root .nx .names ul{justify-content:flex-start;gap:1.1rem 1.5rem}}
 @media(max-width:46rem){:root:root:root:root:root .nx .gain{grid-template-columns:1fr}:root:root:root:root:root .nx .said .wrap{flex-direction:column;align-items:flex-start}:root:root:root:root:root .nx .names img{--k:.76}}
+:root:root:root:root:root .nx .off{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2rem;align-items:center;margin-top:2.2rem;padding-top:2rem;border-top:1px solid #c9d3de}
+:root:root:root:root:root .nx .off>ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+:root:root:root:root:root .nx .off li{background:#fff;border-radius:10px;padding:1rem 1.15rem}
+:root:root:root:root:root .nx .off li h3{margin:0 0 .25rem;font-size:1.05rem}
+:root:root:root:root:root .nx .off li p{margin:0}
+:root:root:root:root:root .nx .off>div p{margin:.5rem 0 1rem}
+@media (max-width:860px){:root:root:root:root:root .nx .off{grid-template-columns:1fr;gap:1.2rem}}
+@media (max-width:560px){:root:root:root:root:root .nx .off>ul{grid-template-columns:1fr;gap:.7rem}}
