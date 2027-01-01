@@ -14,6 +14,7 @@
 ## ServiceNow
 - [ServiceNow support centre](https://www.techx.group/en/servicenow/): what the Strasbourg team takes on and how a handover works
 - [Plans and pricing](https://www.techx.group/en/servicenow/pricing/): day tickets compared with a dedicated administrator
+- [Offshore or a team in France](https://www.techx.group/en/insights/servicenow-offshore-or-france/): how to compare price, data and coordination
 - [Outsourcing or hiring](https://www.techx.group/en/insights/servicenow-tma-vs-hiring/): the cost comparison
 - [When to outsource ServiceNow administration](https://www.techx.group/en/insights/when-to-outsource-servicenow-administration/)
 - [Centre de support ServiceNow (français)](https://www.techx.group/servicenow/)

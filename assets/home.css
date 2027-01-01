@@ -185,3 +185,4 @@
 :root:root:root:root:root .nx .off>div p{margin:.5rem 0 1rem}
 @media (max-width:860px){:root:root:root:root:root .nx .off{grid-template-columns:1fr;gap:1.2rem}}
 @media (max-width:560px){:root:root:root:root:root .nx .off>ul{grid-template-columns:1fr;gap:.7rem}}
+:root:root:root:root:root .nx .off__l{display:inline-block;margin-left:1rem}
