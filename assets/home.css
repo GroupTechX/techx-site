@@ -114,3 +114,4 @@
 :root:root:root:root .nx .win,:root:root:root:root .nx .tabs button{font-family:inherit}
 :root:root:root:root .nx .role{grid-template-columns:minmax(0,1.1fr) minmax(0,1.4fr) 15.5rem}
 @media(max-width:60rem){:root:root:root:root .nx .role{grid-template-columns:1fr}}
+@media(min-width:60.01rem){:root:root:root:root .nx .ways{grid-template-columns:1fr 1fr}}

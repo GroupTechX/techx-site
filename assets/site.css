@@ -99,3 +99,7 @@ h2{font-size:clamp(2rem,1.3rem + 2.6vw,3.4rem)}
 @media (max-width:1320px) and (min-width:901px){:root:root:root:root .ftr__grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:2.5rem 2rem}:root:root:root:root .ftr__brand{grid-column:1/-1;max-width:36rem}}
 :root:root:root:root .hdr__cta{margin-left:.6rem}
 :root:root:root:root .ftr__h{font-weight:700;letter-spacing:0;line-height:1.3}
+@media(min-width:761px){:root:root:root:root .range{grid-template-columns:repeat(3,1fr)}}
+:root:root:root:root .range{gap:1.5rem}
+:root:root:root:root .range a{border:3px solid var(--ink);border-radius:0}
+:root:root:root:root .range a:hover{background:var(--lit)}

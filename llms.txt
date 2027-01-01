@@ -7,7 +7,6 @@
 - Dedicated ServiceNow administrator: from €195 per day on a yearly contract.
 - ServiceNow support centre (TMA, third-party application maintenance): a tech lead, administrators and support staff under one contract, with agreed response times and a monthly review.
 - RUSH, the on-premise AI box by Amantra: 5 to 10 agents per box, from €1,890 per month, no token or GPU charges, live in about 3 hours.
-- RUSH PRO, with Donna voice agents built in: coming in Q1 2027, waitlist open.
 - Amantra marketplace: more than 1,000 ready-made AI agents.
 - All prices are starting prices and exclude VAT.
 
@@ -22,7 +21,6 @@
 ## Amantra AI agents
 - [Amantra platform](https://www.techx.group/en/amantra/): deployment options, access control and results
 - [RUSH](https://www.techx.group/en/amantra/rush/): on-premise AI agents in one box
-- [RUSH PRO](https://www.techx.group/en/amantra/rush-pro/): on-premise voice agents
 - [Agent marketplace](https://www.techx.group/en/amantra/agent-marketplace/)
 - [Agents IA Amantra (français)](https://www.techx.group/amantra/)
 
