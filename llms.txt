@@ -1,13 +1,14 @@
 # Group TechX
 
-> Group TechX runs an onshore ServiceNow support centre in Strasbourg, France, and deploys Amantra AI agents on customers' own premises. It works with companies in French and English.
+> Group TechX runs an onshore ServiceNow support centre in Strasbourg, France, and deploys Amantra AI agents on customers' own premises. Support is given in English, French and German by native speakers.
 
 ## Key facts
-- ServiceNow support: day tickets from €225 each, in packs of at least 10. One ticket is one working day of one team member.
-- Dedicated ServiceNow administrator: from €195 per day on a yearly contract.
+- ServiceNow support: day tickets from €150 each, in packs of at least 10. One ticket is one working day of one team member.
+- Dedicated ServiceNow administrator: from €150 per day on a yearly contract.
 - ServiceNow support centre (TMA, third-party application maintenance): a tech lead, administrators and support staff under one contract, with agreed response times and a monthly review.
-- RUSH, the on-premise AI box by Amantra: 5 to 10 agents per box, from €1,890 per month, no token or GPU charges, live in about 3 hours.
+- RUSH, the on-premise AI box by Amantra: 5 to 10 agents per box, from €189 per agent per month for a full box of 10 (from €1,890 per month per box, same price from 5 to 10 agents), no token or GPU charges, live in about 3 hours.
 - Amantra marketplace: more than 1,000 ready-made AI agents.
+- Support languages: English, French and German, with native speakers.
 - All prices are starting prices and exclude VAT.
 
 ## ServiceNow
@@ -16,6 +17,10 @@
 - [Outsourcing or hiring](https://www.techx.group/en/insights/servicenow-tma-vs-hiring/): the cost comparison
 - [When to outsource ServiceNow administration](https://www.techx.group/en/insights/when-to-outsource-servicenow-administration/)
 - [Centre de support ServiceNow (français)](https://www.techx.group/servicenow/)
+- [Support ServiceNow (français)](https://www.techx.group/servicenow/support/)
+- [Administrateur ServiceNow (français)](https://www.techx.group/servicenow/administrateur/)
+- [TMA ServiceNow (français)](https://www.techx.group/servicenow/tma/)
+- [ServiceNow Support (Deutsch)](https://www.techx.group/de/servicenow/)
 - [Tarifs (français)](https://www.techx.group/servicenow/tarifs/)
 
 ## Amantra AI agents

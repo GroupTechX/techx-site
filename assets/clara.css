@@ -1,0 +1,42 @@
+.clara{position:fixed;right:1.3rem;bottom:1.3rem;z-index:40;font-size:.97rem;line-height:1.5}
+.clara button{font:inherit;cursor:pointer}
+.clara [hidden]{display:none!important}
+.clara__b{display:block;width:4.3rem;height:4.3rem;padding:0;border:3px solid #fff;border-radius:50%;background:#fff;box-shadow:0 6px 24px #0a172659;position:relative;margin-left:auto;transition:transform .2s}
+.clara__b:hover{transform:scale(1.05)}
+.clara__b img{display:block;width:100%;height:100%;border-radius:50%}
+.clara__t{position:absolute;right:5rem;bottom:.8rem;display:flex;align-items:center;background:#fff;border-radius:12px;box-shadow:0 6px 24px #0a172640;white-space:nowrap}
+.clara__t button{border:0;background:none;color:#171b22;padding:.7rem .2rem .7rem 1rem;font-weight:550}
+.clara__t .clara__tx{padding:.7rem .9rem;color:#515a68;font-size:1.2rem;line-height:1}
+.clara__p{position:absolute;right:0;bottom:5.2rem;width:23.5rem;height:min(36rem,calc(100dvh - 11rem));display:flex;flex-direction:column;background:#fff;color:#171b22;border-radius:14px;overflow:hidden;box-shadow:0 20px 70px -10px #0a172680,0 0 0 1px #0a17261a;padding:0;animation:clin .2s ease-out}
+.clara__p header{display:flex;align-items:center;gap:.7rem;background:#152a44;color:#fff;padding:.7rem .9rem}
+.clara__p header img{width:2.9rem;height:2.9rem;border-radius:50%}
+.clara__p header div{flex:1;min-width:0}
+.clara__p header b,.clara__p header span{display:block;line-height:1.3}
+.clara__p header span{font-size:.86rem;color:#c3cfdc}
+.clara__p header button{border:0;background:none;color:#fff;border-radius:6px;padding:.4rem .5rem}
+.clara__p header .clara__r{font-size:.84rem;text-decoration:underline;text-underline-offset:3px}
+.clara__p header .clara__x{font-size:1.5rem;line-height:1}
+.clara__log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:1rem .9rem .4rem;display:flex;flex-direction:column;gap:.6rem;position:relative}
+.clara__m{max-width:88%;align-self:flex-start;background:#eff3f7;border-radius:4px 12px 12px 12px;padding:.6rem .85rem;white-space:pre-line;overflow-wrap:anywhere}
+.clara__m.is-me{align-self:flex-end;background:#1f3a5c;color:#fff;border-radius:12px 12px 4px 12px}
+.clara__m a{color:#a85400;font-weight:600}
+.clara__w{display:flex;gap:.3rem;padding:.9rem}
+.clara__w i{width:.42rem;height:.42rem;border-radius:50%;background:#7b8797;animation:cldot 1s infinite alternate}
+.clara__w i:nth-child(2){animation-delay:.2s}.clara__w i:nth-child(3){animation-delay:.4s}
+.clara__c{display:flex;flex-wrap:wrap;gap:.4rem;padding:.5rem .9rem .8rem}
+.clara__c button{border:1px solid #b9c4d1;background:#fff;color:#1f3a5c;border-radius:8px;padding:.4rem .75rem;font-weight:550;font-size:.92rem}
+.clara__c button:hover{background:#eff3f7}
+.clara__c .is-main{background:#f07d00;border-color:#f07d00;color:#1a1206}
+.clara__c .is-main:hover{background:#ff9526}
+.clara__f{display:flex;gap:.5rem;padding:.7rem .9rem;border-top:1px solid #dde3ea;margin:0}
+.clara__f input{flex:1;min-width:0;margin:0;font-size:1rem;padding:.55rem .75rem;border:1px solid #8a94a3;border-radius:8px;background:#fff;color:#171b22}
+.clara__f button{border:0;border-radius:8px;background:#1f3a5c;color:#fff;padding:.5rem .9rem;font-weight:600}
+.clara__n{margin:0;padding:0 .9rem .7rem;font-size:.8rem;line-height:1.35;color:#515a68;max-width:none}
+body:has(.consent:not([hidden])) .clara:not(.is-open),html.is-quote .clara{visibility:hidden}
+body:has(.mk) .clara{bottom:6.6rem}
+body:has(.mk) .clara__p{height:min(36rem,calc(100dvh - 15rem))}
+@media (max-width:62rem){.clara{right:1rem;bottom:4.9rem}.clara__b{width:3.7rem;height:3.7rem}.clara__t{right:4.3rem}.clara.is-open{inset:0;z-index:60}.clara.is-open .clara__b{display:none}.clara__p,body:has(.mk) .clara__p{inset:auto 0 0 0;width:auto;height:min(40rem,92dvh);border-radius:14px 14px 0 0}.clara.is-open:before{content:"";position:absolute;inset:0;background:#0a172680}body:has(.mk) .clara{bottom:8.4rem}body:has(.mk) .clara.is-open{bottom:0}}
+@keyframes clin{from{opacity:0;transform:translateY(12px)}}
+@keyframes cldot{to{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.clara *{animation:none!important;transition:none!important}}
+@media print{.clara{display:none}}
