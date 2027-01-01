@@ -40,7 +40,7 @@
     var q = document.getElementById('quote'); if (!q || !q.showModal) return;
     if (e.target === q || e.target.closest('.quote__x')) return q.close();
     var a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.closest('.ftr') || a.hreflang) return;
-    var u = new URL(a.href), ok = a.getAttribute('href') === '#contact' || (u.origin === location.origin && u.pathname === (lang === 'en' ? '/en/contact/' : '/contact/')); if (!ok) return;
+    var u = new URL(a.href), ok = a.getAttribute('href') === '#contact' || (u.origin === location.origin && u.pathname === ({ en: '/en/contact/', de: '/de/kontakt/' }[lang] || '/contact/')); if (!ok) return;
     e.preventDefault(); last = a; var k = u.searchParams.get('topic'), o = k && q.querySelector('[data-key="' + k + '"]'); if (o) o.selected = true;
     q.showModal(); document.documentElement.classList.add('is-quote'); if (matchMedia('(min-width:48rem)').matches) q.querySelector('[name=first_name]').focus();
   });

@@ -294,3 +294,5 @@ html.is-quote{overflow:hidden}
 :root:root:root:root .filters button{flex:none;padding:.55rem .8rem;font-size:.93rem}
 @media (max-width:62rem){:root:root:root:root .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1*var(--gutter,1rem));padding-inline:var(--gutter,1rem);clip-path:none;box-shadow:none}}
 :root:root:root:root .price small,:root:root:root:root .offer__p small{display:block;font-size:.88rem;font-weight:500;letter-spacing:0;color:var(--soft);line-height:1.4;margin-top:.15rem}
+:root:root:root:root .hdr__lang+.hdr__lang{margin-left:-.5rem}
+:root:root:root:root :lang(de) h1,:root:root:root:root :lang(de) h2,:root:root:root:root :lang(de) h3,:root:root:root:root :lang(de) dd,:root:root:root:root :lang(de) p,:root:root:root:root :lang(de) li{hyphens:auto;overflow-wrap:break-word;hyphenate-limit-chars:12 5 5}

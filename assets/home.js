@@ -18,3 +18,11 @@
   }); });
   $('#ago').addEventListener('click', function () { var n = team(); fill('rush', n.length ? T.ag.replace('#', n.map(function (b) { return b.textContent; }).join(', ')) : ''); });
 })();
+/*ideas*/(function () {
+  var b = document.querySelector('.idea'), d = document.getElementById('d'); if (!b || !d) return;
+  var T = JSON.parse(b.dataset.t), B = [].slice.call(b.querySelectorAll('.idea__s button')), U = b.querySelectorAll('ul'), on = 0;
+  function year() { var n = +d.value; document.getElementById('yr').textContent = T.eur.replace('#', (n * 355 * 12).toLocaleString(T.loc)); document.getElementById('yd').textContent = n; b.querySelector('.idea__r').hidden = n * 355 < 1890; }
+  d.addEventListener('input', year); year();
+  B.forEach(function (x, i) { x.addEventListener('click', function () { on = i; B.forEach(function (y, j) { y.setAttribute('aria-pressed', i === j); U[j].hidden = i !== j; }); }); });
+  b.querySelector('.btn').addEventListener('click', function () { var f = document.querySelector('#quote .cform'); if (!f) return; var m = f.querySelector('[name=message]'), o = f.querySelector('[data-key=servicenow-project]'); if (o) o.selected = true; if (!m.value || m.value === b.auto) m.value = b.auto = T.msg.replace('#', B[on].textContent); });
+})();

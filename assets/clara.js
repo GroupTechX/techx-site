@@ -22,6 +22,7 @@
     take: 'reprendre reprise prestataire transition handover takeover transfert passation dienstleister',
     proj: 'projet project module integration develop conseil consult implement sap salesforce projekt beratung',
     ref: 'reference client resultat result exemple example experience preuve proof case kunden ergebnis referenz',
+    sat: 'satisf satisfaction avis review temoign testimonial feedback content happy zufrieden bewertung recommand',
     con: 'contrat contract engagement duree resili cancel commitment location lease vertrag kundig laufzeit',
     rdv: 'contact rendez-vous rdv appel telephone phone call meeting email mail humain human person personne parler talk speak conseiller sales commercial demo devis quote angebot kontakt mensch termin anruf',
     who: 'robot bot humaine real vraie clara appelle',
@@ -35,7 +36,7 @@
   };
   var U = { fr: { rush: '/amantra/rush/', am: '/amantra/', mk: '/amantra/marketplace-agents/', tar: '/servicenow/tarifs/', sn: '/servicenow/', adm: '/servicenow/administrateur/', sup: '/servicenow/support/', tma: '/servicenow/tma/', ref: '/cas-clients/', prj: '/services/', c: '/contact/', priv: '/confidentialite/' } };
   U.en = { rush: '/en/amantra/rush/', am: '/en/amantra/', mk: '/en/amantra/agent-marketplace/', tar: '/en/servicenow/pricing/', sn: '/en/servicenow/', adm: '/en/servicenow/pricing/', sup: '/en/servicenow/', tma: '/en/servicenow/', ref: '/en/use-cases/', prj: '/en/services/', c: '/en/contact/', priv: '/en/privacy/' };
-  U.de = Object.assign({}, U.en, { sn: '/de/servicenow/', adm: '/de/servicenow/', sup: '/de/servicenow/', tma: '/de/servicenow/', tar: '/de/servicenow/' });
+  U.de = { rush: '/de/amantra/rush/', am: '/de/amantra/', mk: '/de/amantra/ki-agenten/', tar: '/de/servicenow/preise/', sn: '/de/servicenow/', adm: '/de/servicenow/preise/', sup: '/de/servicenow/', tma: '/de/servicenow/', ref: '/de/referenzen/', prj: '/de/beratung/', c: '/de/kontakt/', priv: '/en/privacy/' };
   var T = {
     fr: {
       role: 'Assistante virtuelle de TechX', open: 'Parler à Clara, assistante virtuelle', close: 'Fermer', ph: 'Posez votre question…', send: 'Envoyer', tease: 'Bonjour, je suis Clara. Je vous aide à choisir ?', note: 'Clara est un programme, pas une personne. Votre conversation reste dans votre navigateur.', again: 'Recommencer',
@@ -56,7 +57,7 @@
         cat: 'Il y a 1 042 agents, classés par métier et par secteur : finance, RH, IT, vente, achats, logistique… [Composer votre équipe]({mk})',
         time: 'Pour ServiceNow, comptez quelques semaines de passation. Un boîtier RUSH est en service en 3 heures environ ; la connexion à vos systèmes dépend de votre environnement.',
         lang: 'Notre support ServiceNow répond en français, en anglais et en allemand, avec des locuteurs natifs. Les agents IA comprennent aussi l’espagnol, l’arabe et bien d’autres langues.',
-        loc: 'Nous sommes à Strasbourg et à Paris, en France. Le support ServiceNow est assuré depuis Strasbourg, dans votre fuseau horaire.',
+        loc: 'Nous sommes à Paris, Strasbourg et Mannheim. Le support ServiceNow est assuré depuis Strasbourg, dans votre fuseau horaire.',
         abs: 'L’équipe prend le relais pendant les congés et les absences. C’est un vrai avantage face à un recrutement ou à un freelance seul.',
         hire: 'Recruter prend des mois et repose sur une seule personne. Un freelance coûte environ 505 € par jour en moyenne. Chez nous, vous avez une équipe, dès 150 € HT par jour. [Comparer]({sn})',
         up: 'Nous testons la nouvelle version sur vos personnalisations, hors production, puis nous planifions la mise en production avec vous.',
@@ -64,6 +65,7 @@
         take: 'Oui, nous reprenons la suite d’un prestataire ou d’un administrateur. Nous commençons par un audit, documentons votre instance, puis travaillons avec votre équipe avant la bascule.',
         proj: 'Oui, nous faisons aussi des projets : nouveaux modules, intégrations, migrations. Ils sont sur devis. [Voir conseil et projets]({prj})',
         ref: 'Trois exemples : 25 000 heures économisées par an chez un équipementier automobile, 50 % de demandes en libre-service chez un fabricant de semi-conducteurs, et 40 % de délais en moins dans un groupe de bancassurance. [Tous les cas clients]({ref})',
+        sat: 'À la Banque de France, 99,8 % des tickets ont été traités dans les délais. Chez un fabricant de semi-conducteurs, le service desk a 30 % de charge en moins, et ses techniciens se consacrent aux incidents de production. Le CTO d’une fintech juge notre expertise technique « sans égale ». [Lire les cas clients]({ref})',
         con: 'L’administrateur dédié est en contrat annuel. Les tickets s’achètent par pack de 10 minimum. RUSH se loue sur 30 mois, avec un boîtier remplacé en cas de panne.',
         rdv: 'Avec plaisir. Laissez vos coordonnées : notre tech lead répond en général sous 24 heures.',
         who: 'Je suis un programme, pas une personne. Je connais bien les offres TechX, et pour le reste je vous passe l’équipe.',
@@ -101,7 +103,7 @@
         cat: 'There are 1,042 agents, sorted by department and industry: finance, HR, IT, sales, procurement, logistics… [Build your team]({mk})',
         time: 'For ServiceNow, allow a few weeks of handover. A RUSH box is running in about 3 hours; connecting your systems depends on your environment.',
         lang: 'Our ServiceNow support team works in English, French and German, with native speakers. The AI agents also understand Spanish, Arabic and many more languages.',
-        loc: 'We are in Strasbourg and Paris, France. ServiceNow support is delivered from Strasbourg, in the European time zone.',
+        loc: 'We are in Paris, Strasbourg and Mannheim. ServiceNow support is delivered from Strasbourg, in the European time zone.',
         abs: 'The team covers holidays and absences. That is a real advantage over a single hire or freelancer.',
         hire: 'Hiring takes months and depends on one person. A freelancer costs about €505 a day on average in France. With us you get a team, from €150 a day excl. VAT. [Compare]({sn})',
         up: 'We test the new version against your customisations, outside production, then plan the go-live with you.',
@@ -109,6 +111,7 @@
         take: 'Yes, we can take over from a partner or an administrator. We start with a review, document your instance, then work alongside your team before the switch.',
         proj: 'Yes, we also run projects: new modules, integrations, migrations. They are quoted separately. [See consulting and projects]({prj})',
         ref: 'Three examples: 25,000 hours saved a year at a car parts manufacturer, 50% self-service at a semiconductor manufacturer, and 40% faster processing at a banking and insurance group. [All use cases]({ref})',
+        sat: 'At Banque de France, 99.8% of tickets were handled on time. At a semiconductor manufacturer, service desk workload fell by 30%, so technicians now focus on production incidents. And a fintech CTO called our technical expertise “second to none”. [Read the use cases]({ref})',
         con: 'The dedicated administrator is on a yearly contract. Tickets come in packs of at least 10. RUSH is leased for 30 months, with a replacement box if it fails.',
         rdv: 'Happy to arrange that. Leave your details and our tech lead usually replies within 24 hours.',
         who: 'I’m a program, not a person. I know the TechX plans well, and I hand over to the team for anything else.',
@@ -130,30 +133,31 @@
     de: {
       role: 'Virtuelle Assistentin von TechX', open: 'Mit Clara chatten, virtuelle Assistentin', close: 'Schließen', ph: 'Ihre Frage…', send: 'Senden', tease: 'Hallo, ich bin Clara. Darf ich helfen?', note: 'Clara ist ein Programm, keine Person. Ihr Gespräch bleibt in Ihrem Browser.', again: 'Neu beginnen',
       hello: 'Hallo, ich bin Clara, die virtuelle Assistentin von TechX. Ich beantworte Fragen zu ServiceNow und KI-Agenten und helfe Ihnen bei der Auswahl. Womit fangen wir an?',
-      c: { f: 'Bei der Auswahl helfen', p: 'Was kostet das?', ai: 'Was können die KI-Agenten?', q: 'Angebot anfordern', sn: 'ServiceNow Support', data: 'Und meine Daten?', t: 'Wie schnell geht es?', ref: 'Gibt es Referenzen?', h: 'Mit einem Menschen sprechen', pa: 'Preise für KI-Agenten', ps: 'Preise für ServiceNow' },
+      c: { f: 'Bei der Auswahl helfen', p: 'Was kostet das?', ai: 'Was können die KI-Agenten?', q: 'Angebot anfordern', sn: 'ServiceNow-Support', data: 'Und meine Daten?', t: 'Wie schnell geht es?', ref: 'Gibt es Referenzen?', h: 'Mit einem Menschen sprechen', pa: 'Preise für KI-Agenten', ps: 'Preise für ServiceNow' },
       a: {
-        price: 'Unsere Startpreise, zzgl. MwSt.:\n• ServiceNow Support oder Administrator: ab 150 € pro Tag\n• Paket mit 10 Tickets: ab 1.250 €\n• KI-Agenten auf RUSH: ab 189 € pro Agent und Monat, also ab 1.890 € pro Monat für eine Box mit 10 Agenten\n• Komplettes Support-Center: auf Anfrage',
-        p_sn: 'ServiceNow Support beginnt bei 150 € pro Tag zzgl. MwSt. Das kleinste Paket umfasst 10 Tickets, ab 1.250 €. Ein fester Administrator beginnt ebenfalls bei 150 € pro Tag, im Jahresvertrag.',
-        p_adm: 'Ein fester ServiceNow Administrator beginnt bei 150 € pro Tag zzgl. MwSt., im Jahresvertrag. Das Team vertritt bei Abwesenheit.',
-        p_ai: 'RUSH beginnt bei 189 € pro Agent und Monat zzgl. MwSt. Sie mieten die ganze Box: ab 1.890 € pro Monat, zum gleichen Preis für 5 bis 10 Agenten. [RUSH ansehen (Englisch)]({rush})',
+        price: 'Unsere Startpreise, zzgl. MwSt.:\n• ServiceNow-Support oder Administrator: ab 150 € pro Tag\n• Paket mit 10 Tickets: ab 1.250 €\n• KI-Agenten auf RUSH: ab 189 € pro Agent und Monat, also ab 1.890 € pro Monat für eine Box mit 10 Agenten\n• Komplettes Support-Center: auf Anfrage',
+        p_sn: 'ServiceNow-Support beginnt bei 150 € pro Tag zzgl. MwSt. Das kleinste Paket umfasst 10 Tickets, ab 1.250 €. Ein fester Administrator beginnt ebenfalls bei 150 € pro Tag, im Jahresvertrag.',
+        p_adm: 'Ein fester ServiceNow-Administrator beginnt bei 150 € pro Tag zzgl. MwSt., im Jahresvertrag. Das Team vertritt bei Abwesenheit.',
+        p_ai: 'RUSH beginnt bei 189 € pro Agent und Monat zzgl. MwSt. Sie mieten die ganze Box: ab 1.890 € pro Monat, zum gleichen Preis für 5 bis 10 Agenten. [RUSH ansehen]({rush})',
         sn: 'Wir übernehmen Tickets, Anpassungen, Upgrades und die Administration Ihrer ServiceNow-Instanz, von Straßburg aus. [Angebote ansehen]({sn})',
         adm: 'Ein fester Administrator betreut Benutzer, Katalog, Workflows und Integrationen. Ab 150 € pro Tag zzgl. MwSt., im Jahresvertrag.',
         tic: 'Unser Support bearbeitet Incidents und Anfragen direkt in Ihrer Instanz. Ein Ticket entspricht einem Arbeitstag, das Paket mit 10 Tickets beginnt bei 1.250 € zzgl. MwSt.',
-        ai: 'Sie übernehmen wiederkehrende Arbeit: Rechnungen abgleichen, Tickets sortieren, Anrufe annehmen, Verträge prüfen. Pro Box wählen Sie 5 bis 10 von 1.042 Agenten. [Agenten ansehen (Englisch)]({mk})',
+        ai: 'Sie übernehmen wiederkehrende Arbeit: Rechnungen abgleichen, Tickets sortieren, Anrufe annehmen, Verträge prüfen. Pro Box wählen Sie 5 bis 10 von 1.042 Agenten. [Agenten ansehen]({mk})',
         data: 'Mit RUSH verlassen Ihre Daten nie Ihr Gebäude. Das Modell läuft auf einer Box in Ihrem Netzwerk, und jede Aktion wird protokolliert. Bei ServiceNow bleiben Ihre Daten in Ihrer Instanz.',
         tok: 'Keine Token-Kosten und keine GPU, die Sie kaufen müssen. Das Modell läuft auf der RUSH-Box, zu einer festen Monatsmiete.',
-        hw: 'RUSH ist eine 15 cm große Box für den Schreibtisch, ohne Serverraum. [Technische Daten (Englisch)]({rush})',
-        cat: 'Es gibt 1.042 Agenten, sortiert nach Abteilung und Branche. [Zum Katalog (Englisch)]({mk})',
+        hw: 'RUSH ist eine 15 cm große Box für den Schreibtisch, ohne Serverraum. [Technische Daten]({rush})',
+        cat: 'Es gibt 1.042 Agenten, sortiert nach Abteilung und Branche. [Zum Katalog]({mk})',
         time: 'Bei ServiceNow dauert die Übergabe einige Wochen. Eine RUSH-Box läuft nach etwa 3 Stunden; die Anbindung Ihrer Systeme hängt von Ihrer Umgebung ab.',
-        lang: 'Unser ServiceNow Support arbeitet auf Deutsch, Englisch und Französisch, mit Muttersprachlern.',
-        loc: 'Wir sitzen in Straßburg und Paris. Der ServiceNow Support kommt aus Straßburg, direkt an der deutschen Grenze.',
+        lang: 'Unser ServiceNow-Support arbeitet auf Deutsch, Englisch und Französisch, mit Muttersprachlern.',
+        loc: 'Wir sind in Paris, Straßburg und Mannheim. Der ServiceNow-Support kommt aus Straßburg, direkt an der deutschen Grenze.',
         abs: 'Das Team vertritt bei Urlaub und Krankheit.', hire: 'Eine Einstellung dauert Monate und hängt an einer Person. Bei uns bekommen Sie ein Team, ab 150 € pro Tag zzgl. MwSt.',
         up: 'Wir testen die neue Version außerhalb der Produktion und planen den Go-live mit Ihnen.', por: 'Wir vereinfachen Formulare und automatisieren häufige Anfragen. Bei einem Halbleiterhersteller laufen 50 % der Anfragen im Self-Service.',
         take: 'Ja, wir übernehmen auch von einem anderen Dienstleister oder Administrator. Wir beginnen mit einer Analyse und dokumentieren Ihre Instanz.', proj: 'Ja, wir machen auch Projekte: neue Module, Integrationen, Migrationen. Der Preis kommt auf Anfrage.',
-        ref: 'Drei Beispiele: 25.000 Stunden Ersparnis pro Jahr bei einem Autozulieferer, 50 % Self-Service bei einem Halbleiterhersteller und 40 % schnellere Bearbeitung bei einer Bank- und Versicherungsgruppe. [Alle Referenzen (Englisch)]({ref})',
+        ref: 'Drei Beispiele: 25.000 Stunden Ersparnis pro Jahr bei einem Autozulieferer, 50 % Self-Service bei einem Halbleiterhersteller und 40 % schnellere Bearbeitung bei einer Bank- und Versicherungsgruppe. [Alle Referenzen]({ref})',
+        sat: 'Bei der Banque de France wurden 99,8 % der Tickets fristgerecht bearbeitet. Bei einem Halbleiterhersteller sank die Last im Service Desk um 30 %. [Referenzen lesen]({ref})',
         con: 'Der feste Administrator läuft im Jahresvertrag. Tickets gibt es ab 10 Stück. RUSH wird für 30 Monate gemietet.', rdv: 'Gerne. Hinterlassen Sie Ihre Kontaktdaten, unser Tech Lead antwortet in der Regel innerhalb von 24 Stunden.',
         who: 'Ich bin ein Programm, keine Person. Für alles Weitere übergebe ich an das Team.', co: 'Group TechX ist auf ServiceNow spezialisiert und Partner von Amantra für KI-Agenten. CEO ist Dr. Aziz Fatehi.',
-        job: 'Ich kenne nur unsere Angebote. Für Bewerbungen nutzen Sie bitte die [Kontaktseite (Englisch)]({c}).', neg: 'Rabatte kann ich nicht geben. Für größere Mengen fordern Sie bitte ein Angebot an.', why: 'Das sind Startpreise. Der Endpreis hängt von Angebot, Laufzeit und Umfang ab.',
+        job: 'Ich kenne nur unsere Angebote. Für Bewerbungen nutzen Sie bitte die [Kontaktseite]({c}).', neg: 'Rabatte kann ich nicht geben. Für größere Mengen fordern Sie bitte ein Angebot an.', why: 'Das sind Startpreise. Der Endpreis hängt von Angebot, Laufzeit und Umfang ab.',
         hi: 'Hallo! Geht es um ServiceNow oder um KI-Agenten?', ty: 'Gerne! Noch etwas?', none: 'Ich möchte nichts erfinden. Ich kann die Frage an das Team weitergeben oder hier helfen:'
       },
       pass: 'Frage weitergeben', f: {
@@ -165,7 +169,7 @@
       sum: 'Bedarf: #1.', s2: 'ServiceNow bereits im Einsatz: #.', s3: 'Daten müssen im Haus bleiben: #.', ask: 'Meine Frage: #', via: '(Mit Clara vorbereitet)', small: 'Ihre Anfrage ist vorbereitet. Es fehlen nur Ihre Kontaktdaten.'
     }
   };
-  var NEXT = { price: 'f q', p_sn: 'f t q', p_adm: 't ref q', p_ai: 'ai data q', sn: 'ps f ref', adm: 't ref q', tic: 'ps t q', ai: 'pa data q', data: 'pa t q', tok: 'pa data q', hw: 'pa t q', cat: 'pa q', time: 'p q', lang: 'ps q', loc: 'ps q', abs: 'ps q', hire: 'ps f q', up: 'ps q', por: 'ps q', take: 't ps q', proj: 'ref q', ref: 'f q', con: 'p q', rdv: 'q', who: 'f p h', co: 'ref p h', neg: 'f q', why: 'f q', hi: 'sn ai f p', ty: 'f q', none: 'f p ai' };
+  var NEXT = { price: 'f q', p_sn: 'f t q', p_adm: 't ref q', p_ai: 'ai data q', sn: 'ps f ref', adm: 't ref q', tic: 'ps t q', ai: 'pa data q', data: 'pa t q', tok: 'pa data q', hw: 'pa t q', cat: 'pa q', time: 'p q', lang: 'ps q', loc: 'ps q', abs: 'ps q', hire: 'ps f q', up: 'ps q', por: 'ps q', take: 't ps q', proj: 'ref q', ref: 'f q', sat: 'ref q', con: 'p q', rdv: 'q', who: 'f p h', co: 'ref p h', neg: 'f q', why: 'f q', hi: 'sn ai f p', ty: 'f q', none: 'f p ai' };
   var KEY = { p_ai: 'rush', ai: 'rush', data: 'rush', tok: 'rush', hw: 'rush', cat: 'rush', p_adm: 'tma-days', adm: 'tma-days', hire: 'tma-days', p_sn: 'tma-tickets', tic: 'tma-tickets', sn: 'tma-tickets', up: 'tma-tickets', proj: 'servicenow-project', por: 'servicenow-project' };
   var L = T[page] ? page : 'fr', S = { log: [], area: /amantra|agent|ia-|ai-|tuteur|token/.test(path) ? 'ai' : /servicenow|tma/.test(path) ? 'sn' : '', key: '', flow: null, l: L, last: '' };
   try { var old = JSON.parse(sessionStorage.getItem('clara') || 'null'); if (old && old.page === L) { old.area = S.area || old.area; S = old; L = S.l; } } catch (e) {}
@@ -197,7 +201,7 @@
     if (any('neg')) return 'neg';
     if (any('why') && (any('p') || S.last.indexOf('p') === 0)) return 'why';
     if (any('p')) return any('tok') ? 'tok' : both ? 'price' : any('adm') ? 'p_adm' : any('hire') ? 'hire' : any('ai') || any('sn') || any('tic') || S.last && S.last !== 'price' ? (S.area === 'ai' ? 'p_ai' : S.area === 'sn' ? 'p_sn' : 'price') : 'price';
-    ['tok', 'take', 'up', 'por', 'abs', 'hire', 'data', 'lang', 'hw', 'cat', 'con', 'time', 'ref', 'rdv', 'proj', 'loc', 'cmp', 'adm', 'tic', 'ai', 'sn', 'who', 'co', 'hi', 'ty'].reduce(function (m, k) { if (s[k] > m) { id = k; return s[k]; } return m; }, 0);
+    ['tok', 'take', 'up', 'por', 'abs', 'hire', 'data', 'lang', 'hw', 'cat', 'con', 'time', 'sat', 'ref', 'rdv', 'proj', 'loc', 'cmp', 'adm', 'tic', 'ai', 'sn', 'who', 'co', 'hi', 'ty'].reduce(function (m, k) { if (s[k] > m) { id = k; return s[k]; } return m; }, 0);
     return id || 'none';
   }
 

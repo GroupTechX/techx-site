@@ -40,3 +40,4 @@ body:has(.mk) .clara__p{height:min(36rem,calc(100dvh - 15rem))}
 @keyframes cldot{to{opacity:.25}}
 @media (prefers-reduced-motion:reduce){.clara *{animation:none!important;transition:none!important}}
 @media print{.clara{display:none}}
+.clara img{object-fit:cover;object-position:50% 20%}

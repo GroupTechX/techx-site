@@ -145,3 +145,35 @@
 :root:root:root:root:root .nx .qa summary{font-size:1rem}
 :root:root:root:root:root .nx .fine{font-size:.82rem}
 :root:root:root:root:root .nx .tabs [role=tab]:focus-visible{background:var(--sky)}
+:root:root:root:root:root .nx .names{padding-block:1.1rem 1.3rem}
+:root:root:root:root:root .nx .names .wrap{flex-direction:column;align-items:stretch;gap:.9rem}
+:root:root:root:root:root .nx .names p{flex:none;font-size:.92rem}
+:root:root:root:root:root .nx .names ul{gap:1rem 1.1rem}
+:root:root:root:root:root .nx .names img{height:auto;width:calc(var(--w)*var(--k,1)*1px);max-width:none}
+:root:root:root:root:root .nx .said{border-bottom:1px solid var(--line)}
+:root:root:root:root:root .nx .said .wrap{display:flex;align-items:center;justify-content:space-between;gap:.6rem 2rem;padding-block:1rem}
+:root:root:root:root:root .nx .said blockquote{margin:0;padding:0;border:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:.1rem 1rem}
+:root:root:root:root:root .nx .said blockquote p{margin:0;max-width:none;font-size:1.08rem;font-weight:600;color:var(--blue)}
+:root:root:root:root:root .nx .said footer{color:var(--soft);font-size:.95rem}
+:root:root:root:root:root .nx .said a{flex:none}
+:root:root:root:root:root .nx .gain{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+:root:root:root:root:root .nx .gain a{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);background:var(--sky);border-radius:10px;padding:1.1rem 1.2rem;transition:background .2s}
+:root:root:root:root:root .nx .gain a:hover{background:#e2e9f1}
+:root:root:root:root:root .nx .gain strong{font-size:1.7rem;font-weight:660;line-height:1.2;color:var(--blue)}
+:root:root:root:root:root .nx .gain b{font-weight:620}
+:root:root:root:root:root .nx .gain span{color:var(--soft);margin:.5rem 0 .8rem;font-size:.97rem}
+:root:root:root:root:root .nx .gain em{font-style:normal;font-size:.9rem;font-weight:600;margin-top:auto;color:var(--orange-text)}
+:root:root:root:root:root .nx .idea{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 3rem;margin-top:1.4rem;background:var(--blue);color:#fff;border-radius:12px;padding:1.5rem 1.6rem}
+:root:root:root:root:root .nx .idea h2{margin:0 0 .5rem;color:#fff}
+:root:root:root:root:root .nx .idea h2 span{white-space:nowrap}
+:root:root:root:root:root .nx .idea p{color:#d5dfea;margin:0}
+:root:root:root:root:root .nx .idea .idea__r{margin-top:.9rem;color:#fff;font-weight:560}
+:root:root:root:root:root .nx .idea p a{color:#fff}
+:root:root:root:root:root .nx .idea__s{display:flex;flex-wrap:wrap;gap:.45rem;margin-bottom:1rem}
+:root:root:root:root:root .nx .idea__s button{font:inherit;font-size:.95rem;font-weight:580;cursor:pointer;border:0;border-radius:8px;padding:.45rem .85rem;background:#36506f;color:#fff}
+:root:root:root:root:root .nx .idea__s button[aria-pressed=true]{background:#fff;color:var(--ink)}
+:root:root:root:root:root .nx .idea ul{margin-bottom:1.1rem}
+:root:root:root:root:root .nx .idea ul[hidden],:root:root:root:root:root .nx .idea__r[hidden]{display:none}
+@media(max-width:80rem){:root:root:root:root:root .nx .names img{--k:.84}}
+@media(max-width:62rem){:root:root:root:root:root .nx .gain{grid-template-columns:1fr 1fr}:root:root:root:root:root .nx .idea{grid-template-columns:1fr}:root:root:root:root:root .nx .names ul{justify-content:flex-start;gap:1.1rem 1.5rem}}
+@media(max-width:46rem){:root:root:root:root:root .nx .gain{grid-template-columns:1fr}:root:root:root:root:root .nx .said .wrap{flex-direction:column;align-items:flex-start}:root:root:root:root:root .nx .names img{--k:.76}}
