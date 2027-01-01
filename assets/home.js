@@ -3,7 +3,7 @@
   var T = JSON.parse(m.dataset.t), $ = function (s) { return m.querySelector(s); }, A = function (s) { return [].slice.call(m.querySelectorAll(s)); };
   var form = document.querySelector('#quote .cform'), msg = form.querySelector('[name=message]'), auto = '', d = $('#d'), eur = function (n) { return T.eur.replace('#', n.toLocaleString(T.loc)); };
   function fill(key, text) { var o = form.querySelector('[name=topic] [data-key="' + key + '"]'); if (o) o.selected = true; if (text && (!msg.value || msg.value === auto)) msg.value = auto = text; }
-  function save() { var n = +d.value; $('#n').textContent = n; $('#ba').textContent = eur(n * 505); $('#bb').textContent = eur(n * 175); $('#sv').textContent = eur(n * 330); d.style.setProperty('--p', (n - 1) / 19 * 100 + '%'); $('.bars').style.setProperty('--w', (28 + n * 3.6) + '%'); }
+  function save() { var n = +d.value; $('#n').textContent = n; $('#ba').textContent = eur(n * 505); $('#bb').textContent = eur(n * 195); $('#sv').textContent = eur(n * 310); d.style.setProperty('--p', (n - 1) / 19 * 100 + '%'); $('.bars').style.setProperty('--w', (28 + n * 3.6) + '%'); }
   d.addEventListener('input', save); save();
   $('#send').addEventListener('click', function () { fill('tma-days', T.sav.replace('#', d.value)); });
   var tabs = A('.pick [role=tab]');
@@ -21,7 +21,7 @@
 /*ideas*/(function () {
   var b = document.querySelector('.idea'), d = document.getElementById('d'); if (!b || !d) return;
   var T = JSON.parse(b.dataset.t), B = [].slice.call(b.querySelectorAll('.idea__s button')), U = b.querySelectorAll('ul'), on = 0;
-  function year() { var n = +d.value; document.getElementById('yr').textContent = T.eur.replace('#', (n * 330 * 12).toLocaleString(T.loc)); document.getElementById('yd').textContent = n; b.querySelector('.idea__r').hidden = n * 330 < 1890; }
+  function year() { var n = +d.value; document.getElementById('yr').textContent = T.eur.replace('#', (n * 310 * 12).toLocaleString(T.loc)); document.getElementById('yd').textContent = n; b.querySelector('.idea__r').hidden = n * 310 < 1890; }
   d.addEventListener('input', year); year();
   B.forEach(function (x, i) { x.addEventListener('click', function () { on = i; B.forEach(function (y, j) { y.setAttribute('aria-pressed', i === j); U[j].hidden = i !== j; }); }); });
   b.querySelector('.btn').addEventListener('click', function () { var f = document.querySelector('#quote .cform'); if (!f) return; var m = f.querySelector('[name=message]'), o = f.querySelector('[data-key=servicenow-project]'); if (o) o.selected = true; if (!m.value || m.value === b.auto) m.value = b.auto = T.msg.replace('#', B[on].textContent); });
