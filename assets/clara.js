@@ -41,7 +41,7 @@
   U.de = { rush: '/de/amantra/rush/', am: '/de/amantra/', mk: '/de/amantra/ki-agenten/', tar: '/de/servicenow/preise/', sn: '/de/servicenow/', adm: '/de/servicenow/preise/', sup: '/de/servicenow/', tma: '/de/servicenow/', ref: '/de/referenzen/', prj: '/de/beratung/', c: '/de/kontakt/', priv: '/en/privacy/' };
   var T = {
     fr: {
-      open: 'Parler à Clara', close: 'Fermer', ph: 'Posez votre question…', send: 'Envoyer', tease: 'Bonjour, je suis Clara. Je vous aide à choisir ?', note: 'Clara est un programme, pas une personne. Votre conversation reste dans votre navigateur.', again: 'Recommencer',
+      open: 'Demandez à Clara', close: 'Fermer', ph: 'Posez votre question…', send: 'Envoyer', tease: 'Bonjour, je suis Clara. Je vous aide à choisir ?', note: 'Clara est un programme, pas une personne. Votre conversation reste dans votre navigateur.', again: 'Recommencer',
       hello: 'Bonjour, je suis Clara. Je réponds à vos questions sur ServiceNow et les agents IA, et je vous aide à choisir la bonne offre. Par quoi commence-t-on ?',
       c: { f: 'Aidez-moi à choisir', p: 'Quels sont vos prix ?', ai: 'Que font vos agents IA ?', q: 'Demander un devis', sn: 'Support ServiceNow', data: 'Et mes données ?', t: 'En combien de temps ?', ref: 'Des exemples clients ?', h: 'Parler à un humain', pa: 'Prix des agents IA', ps: 'Prix ServiceNow' },
       a: {
@@ -89,7 +89,7 @@
       sum: 'Besoin : #1.', s2: 'ServiceNow déjà en place : #.', s3: 'Données à garder sur site : #.', ask: 'Ma question : #', via: '(Préparé avec Clara)', small: 'Votre demande est prête, il reste à ajouter vos coordonnées.'
     },
     en: {
-      open: 'Chat with Clara', close: 'Close', ph: 'Ask your question…', send: 'Send', tease: 'Hi, I’m Clara. Can I help you choose?', note: 'Clara is a program, not a person. Your conversation stays in your browser.', again: 'Start again',
+      open: 'Ask Clara', close: 'Close', ph: 'Ask your question…', send: 'Send', tease: 'Hi, I’m Clara. Can I help you choose?', note: 'Clara is a program, not a person. Your conversation stays in your browser.', again: 'Start again',
       hello: 'Hi, I’m Clara. I answer questions about ServiceNow and AI agents, and help you choose the right plan. Where shall we start?',
       c: { f: 'Help me choose', p: 'What are your prices?', ai: 'What do your AI agents do?', q: 'Get a quote', sn: 'ServiceNow support', data: 'What about my data?', t: 'How long does it take?', ref: 'Any client examples?', h: 'Talk to a human', pa: 'AI agent prices', ps: 'ServiceNow prices' },
       a: {
@@ -137,7 +137,7 @@
       sum: 'What we need: #1.', s2: 'Already using ServiceNow: #.', s3: 'Data must stay on site: #.', ask: 'My question: #', via: '(Prepared with Clara)', small: 'Your request is ready. Just add your contact details.'
     },
     de: {
-      open: 'Mit Clara chatten', close: 'Schließen', ph: 'Ihre Frage…', send: 'Senden', tease: 'Hallo, ich bin Clara. Darf ich helfen?', note: 'Clara ist ein Programm, keine Person. Ihr Gespräch bleibt in Ihrem Browser.', again: 'Neu beginnen',
+      open: 'Clara fragen', close: 'Schließen', ph: 'Ihre Frage…', send: 'Senden', tease: 'Hallo, ich bin Clara. Darf ich helfen?', note: 'Clara ist ein Programm, keine Person. Ihr Gespräch bleibt in Ihrem Browser.', again: 'Neu beginnen',
       hello: 'Hallo, ich bin Clara. Ich beantworte Fragen zu ServiceNow und KI-Agenten und helfe Ihnen bei der Auswahl. Womit fangen wir an?',
       c: { f: 'Bei der Auswahl helfen', p: 'Was kostet das?', ai: 'Was können die KI-Agenten?', q: 'Angebot anfordern', sn: 'ServiceNow-Support', data: 'Und meine Daten?', t: 'Wie schnell geht es?', ref: 'Gibt es Referenzen?', h: 'Mit einem Menschen sprechen', pa: 'Preise für KI-Agenten', ps: 'Preise für ServiceNow' },
       a: {
@@ -226,10 +226,10 @@
   var root = $('div', 'clara'), btn = $('button', 'clara__b'), pan = $('section', 'clara__p'), log = $('div', 'clara__log'), chips = $('div', 'clara__c'), form = $('form', 'clara__f'), inp = $('input'), tease = $('div', 'clara__t'), head = $('header'), busy = 0;
   var img = function () { var i = $('img'); i.src = AV; i.alt = ''; i.width = i.height = 64; return i; };
   function labels() {
-    var t = T[L]; btn.setAttribute('aria-label', t.open); pan.setAttribute('aria-label', 'Clara'); inp.placeholder = t.ph; inp.setAttribute('aria-label', t.ph); pan.lang = L;
+    var t = T[L]; btn.setAttribute('aria-label', t.open); btn.querySelector('.clara__l').textContent = t.open; pan.setAttribute('aria-label', 'Clara'); inp.placeholder = t.ph; inp.setAttribute('aria-label', t.ph); pan.lang = L;
     head.querySelector('.clara__x').setAttribute('aria-label', t.close); head.querySelector('.clara__r').textContent = t.again; form.querySelector('button').textContent = t.send; pan.querySelector('.clara__n').textContent = t.note;
   }
-  btn.type = 'button'; btn.append(img()); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'clara'); pan.id = 'clara'; pan.hidden = true; pan.setAttribute('role', 'dialog');
+  btn.type = 'button'; btn.append(img(), $('span', 'clara__l')); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'clara'); pan.id = 'clara'; pan.hidden = true; pan.setAttribute('role', 'dialog');
   head.append(img(), (function () { var d = $('div'); d.append($('b', '', 'Clara')); return d; })(), $('button', 'clara__r'), $('button', 'clara__x', '×')); head.querySelectorAll('button').forEach(function (b) { b.type = 'button'; });
   log.setAttribute('role', 'log'); log.setAttribute('aria-live', 'polite'); inp.maxLength = 300; inp.autocomplete = 'off'; form.append(inp, $('button')); pan.append(head, log, chips, form, $('p', 'clara__n')); root.append(pan, tease, btn);
 
