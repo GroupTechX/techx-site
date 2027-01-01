@@ -1,0 +1,34 @@
+# Group TechX
+
+> Group TechX runs an onshore ServiceNow support centre in Strasbourg, France, and deploys Amantra AI agents on customers' own premises. It works with companies in French and English.
+
+## Key facts
+- ServiceNow support: day tickets from €225 each, in packs of at least 10. One ticket is one working day of one team member.
+- Dedicated ServiceNow administrator: from €195 per day on a yearly contract.
+- ServiceNow support centre (TMA, third-party application maintenance): a tech lead, administrators and support staff under one contract, with agreed response times and a monthly review.
+- RUSH, the on-premise AI box by Amantra: 5 to 10 agents per box, from €1,890 per month, no token or GPU charges, live in about 3 hours.
+- RUSH PRO, with Donna voice agents built in: coming in Q1 2027, waitlist open.
+- Amantra marketplace: more than 1,000 ready-made AI agents.
+- All prices are starting prices and exclude VAT.
+
+## ServiceNow
+- [ServiceNow support centre](https://www.techx.group/en/servicenow/): what the Strasbourg team takes on and how a handover works
+- [Plans and pricing](https://www.techx.group/en/servicenow/pricing/): day tickets compared with a dedicated administrator
+- [Outsourcing or hiring](https://www.techx.group/en/insights/servicenow-tma-vs-hiring/): the cost comparison
+- [When to outsource ServiceNow administration](https://www.techx.group/en/insights/when-to-outsource-servicenow-administration/)
+- [Centre de support ServiceNow (français)](https://www.techx.group/servicenow/)
+- [Tarifs (français)](https://www.techx.group/servicenow/tarifs/)
+
+## Amantra AI agents
+- [Amantra platform](https://www.techx.group/en/amantra/): deployment options, access control and results
+- [RUSH](https://www.techx.group/en/amantra/rush/): on-premise AI agents in one box
+- [RUSH PRO](https://www.techx.group/en/amantra/rush-pro/): on-premise voice agents
+- [Agent marketplace](https://www.techx.group/en/amantra/agent-marketplace/)
+- [Agents IA Amantra (français)](https://www.techx.group/amantra/)
+
+## Proof
+- [Use cases](https://www.techx.group/en/use-cases/)
+- [Cas clients (français)](https://www.techx.group/cas-clients/)
+
+## Contact
+- [Contact form](https://www.techx.group/en/contact/): replies usually within 24 hours
